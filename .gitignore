@@ -1,0 +1,41 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# AWS credentials and configuration
+.aws/
+credentials
+*.pem
+*.key
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# AWS SAM build artifacts
+.aws-sam/
+sam-build/
+
+# Build outputs
+build/
+dist/
+coverage/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
