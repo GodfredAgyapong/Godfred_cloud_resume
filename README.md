@@ -15,21 +15,21 @@ The project involves building and deploying a personal resume website using AWS 
 
 ## Technology Stack
 
-#### ```      Technology        :              Purpose      
-
-- AWS                       :      Cloud infrastructure                  |
-- Amazon S3                 :      Static website hosting/storage        |
-- Amazon CloudFront         :      Content delivery                      |
-- AWS Certificate Manager   :      HTTPS certificates                    |
-- Amazon Route 53           :      DNS management                        |
-- AWS Lambda                :      Serverless backend                    |
-- Amazon DynamoDB           :      Visitor counter storage               |
-- Amazon API Gateway        :      Backend API                           |
-- AWS SAM                   :      Infrastructure as Code and deployment |
-- Git & GitHub              :      Version control and source management |
-- HTML, CSS & JavaScript    :      Frontend development                  |
-- Python                    :      Backend development                   |
-- GitHub Actions            :      CI/CD automation                      | ```
+|      Technology           |                 Purpose                    |
+| --------------------------| -------------------------------------------|
+| AWS                       |      Cloud infrastructure                  |
+| Amazon S3                 |      Static website hosting/storage        |
+| Amazon CloudFront         |      Content delivery                      |
+| AWS Certificate Manager   |      HTTPS certificates                    |
+| Amazon Route 53           |      DNS management                        |
+| AWS Lambda                |      Serverless backend                    |
+| Amazon DynamoDB           |      Visitor counter storage               |
+| Amazon API Gateway        |      Backend API                           |
+| AWS SAM                   |      Infrastructure as Code and deployment |
+| Git & GitHub              |      Version control and source management |
+| HTML, CSS & JavaScript    |      Frontend development                  |
+| Python                    |      Backend development                   |
+| GitHub Actions            |      CI/CD automation                      |
 
 ## Project Architecture
 
