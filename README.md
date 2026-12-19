@@ -18,11 +18,11 @@ The project involves building and deploying a personal resume website using AWS 
 ####      Technology      &emsp;&emsp;&emsp;&emsp;  Purpose      
 
 - AWS &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Cloud infrastructure                  
-- Amazon S3 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Static website hosting/storage        
+- Amazon S3 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Static website hosting/storage        
 - Amazon CloudFront &emsp;&emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Content delivery                      
-- AWS Certificate Manager &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; HTTPS certificates                    
-- Amazon Route 53 &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; DNS management                        
-- AWS Lambda &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Serverless backend                    
+- AWS Certificate Manager &emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; HTTPS certificates                    
+- Amazon Route 53 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; DNS management                        
+- AWS Lambda &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Serverless backend                    
 - Amazon DynamoDB &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Visitor counter storage               
 - Amazon API Gateway &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Backend API                           
 - AWS SAM &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Infrastructure as Code and deployment 
