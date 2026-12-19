@@ -54,7 +54,7 @@ The application will use AWS serverless services to deliver a secure and scalabl
 
 ## Repository
 
-GitHub: https://github.com/GodfredAgyapong/Godfred_cloud_resume
+GitHub: [Godfred_cloud_resume](https://github.com/GodfredAgyapong/Godfred_cloud_resume)
 
 ---
 
