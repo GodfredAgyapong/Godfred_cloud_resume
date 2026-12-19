@@ -15,21 +15,21 @@ The project involves building and deploying a personal resume website using AWS 
 
 ## Technology Stack
 
-|<ins>      Technology      &emsp;&emsp;&emsp;&emsp;  Purpose</ins>      |
+####      Technology      &emsp;&emsp;&emsp;&emsp;  Purpose      
 
-| AWS                       -      Cloud infrastructure                  |
-| Amazon S3                 |      Static website hosting/storage        |
-| Amazon CloudFront         |      Content delivery                      |
-| AWS Certificate Manager   |      HTTPS certificates                    |
-| Amazon Route 53           |      DNS management                        |
-| AWS Lambda                |      Serverless backend                    |
-| Amazon DynamoDB           |      Visitor counter storage               |
-| Amazon API Gateway        |      Backend API                           |
-| AWS SAM                   |      Infrastructure as Code and deployment |
-| Git & GitHub              |      Version control and source management |
-| HTML, CSS & JavaScript    |      Frontend development                  |
-| Python                    |      Backend development                   |
-| GitHub Actions            |      CI/CD automation                      |
+- AWS &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Cloud infrastructure                  
+- Amazon S3 &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Static website hosting/storage        
+- Amazon CloudFront &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Content delivery                      
+- AWS Certificate Manager &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; HTTPS certificates                    
+- Amazon Route 53 &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; DNS management                        
+- AWS Lambda &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Serverless backend                    
+- Amazon DynamoDB &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Visitor counter storage               
+- Amazon API Gateway &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Backend API                           
+- AWS SAM &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Infrastructure as Code and deployment 
+- Git & GitHub &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Version control and source management 
+- HTML, CSS & JavaScript &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Frontend development                  
+- Python  &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; Backend development                   
+- GitHub Actions &emsp;&emsp;&emsp;&emsp; : &emsp;&emsp;&emsp;&emsp; CI/CD automation                      
 
 ## Project Architecture
 
