@@ -15,7 +15,7 @@ The project involves building and deploying a personal resume website using AWS 
 
 ## Technology Stack
 
-|      Technology           |                 Purpose                    |
+|      Technology           &emsp;&emsp;                 Purpose                    |
 
 | AWS                       -      Cloud infrastructure                  |
 | Amazon S3                 |      Static website hosting/storage        |
