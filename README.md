@@ -17,7 +17,7 @@ The project involves building and deploying a personal resume website using AWS 
 
 |      Technology           |                 Purpose                    |
 
-| AWS                       |      Cloud infrastructure                  |
+| AWS                       -      Cloud infrastructure                  |
 | Amazon S3                 |      Static website hosting/storage        |
 | Amazon CloudFront         |      Content delivery                      |
 | AWS Certificate Manager   |      HTTPS certificates                    |
